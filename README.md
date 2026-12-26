@@ -51,4 +51,4 @@ node factory.mjs check target/projection.mjs
 - `maker.mjs`, `reviewer.mjs` — окремі ролі агентів.
 - `server.mjs`, `factory-dashboard.html` — локальна панель.
 - `control/calc-check.mjs` — перевірка результату за публічним набором.
-- `docs/` — специфікація, критерії, технічний задум і сценарій демонстрації.
+- `docs/` — критерії приймання, контракт Maker-а та технічний опис.
